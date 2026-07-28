@@ -40,13 +40,4 @@ A comprehensive, desktop-based interactive GUI application built in **Java Swing
 
 ### Prerequisites
 - **Java Development Kit (JDK 8 or higher)** installed.
-
-### Execution Steps
-
-1. **Clone the repository**:
-   ```bash
-   git clone [https://github.com/YOUR_USERNAME/java-dsa-visualizer.git](https://github.com/minahiliftikhar14/java-dsa-visualizer.git)
-   cd java-dsa-visualizer
-   javac -d bin src/DSAProject.java
-   java -cp bin DSAProject
    Developed during Semester 1 | Software Engineering Program, University of Gujrat
